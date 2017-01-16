@@ -4,7 +4,7 @@ It builds a simple window, adds components to it, registers event handlers which
 
 Here's a screenshot of the example application in action:
 
-[[https://github.com/icza/gowut/raw/dev/_images/full_app_example.png|alt=Full App Screenshot]]
+![Full App Screenshot](https://github.com/icza/gowut/raw/dev/_images/full_app_example.png)
 
 And you can find the source code here: [simple_demo.go](https://github.com/icza/gowut/blob/master/_examples/simple/simple_demo.go).
 
