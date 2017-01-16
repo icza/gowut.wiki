@@ -34,9 +34,9 @@ The state of the components are stored on server side, in the memory. This means
 
 AJAX technology is used also to refresh some parts (components) that change (during event handling) without having to reload the whole page to see the changes.
 
-To quickly test it and see it in action, run the **"Showcase of Features"** application by typing: (assuming you're in the root of your `GOPATH`)
+To quickly test it and see it in action, run the **"Showcase of Features"** application by typing:
 
-    go run src/github.com/icza/gowut/_examples/showcase/showcase.go
+    go run $GOPATH/src/github.com/icza/gowut/_examples/showcase/showcase.go
 
 **Check out the live demo here: https://gowut-demo.appspot.com/show**
 
