@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 Gowut (Go Web UI Toolkit) is a full-featured, easy to use, platform independent Web UI Toolkit written in pure Go, no platform dependent native code is linked or called.
 
@@ -19,3 +19,17 @@ To quickly test it and see it in action, run the **"Showcase of Features"** appl
     go run src/github.com/icza/gowut/_examples/showcase/showcase.go
 
 **Check out the live demo here: https://gowut-demo.appspot.com/show**
+
+## Further reading
+
+Read the complete documentation here: [Documentation](https://github.com/icza/gowut/wiki/Documentation)
+
+Check out a full application example here: Full App Example
+
+Check out the godoc of Gowut: http://godoc.org/github.com/icza/gowut/gwu
+
+Bug reporting, issue tracking: https://github.com/icza/gowut/issues
+
+Development takes place in the dev branch: https://github.com/icza/gowut/tree/dev
+
+Discussion forum: https://groups.google.com/d/forum/gowebuitoolkit
