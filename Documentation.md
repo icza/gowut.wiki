@@ -56,3 +56,40 @@ The `HandleEvent()` method of an event handler gets an `Event` value which has m
 
 Creating a session from an event handler during event dispatching requires a public window and an event source component (e.g. a `Button`). There is another handy way to create sessions. Sessions can also be created automatically by requesting pre-registered paths, paths of not-yet existing windows. When such a window is requested and no private session associated with the client exists, a new session will be created. A registered `SessionHandler` can be used then to create the window prior to it being served.
 
+Here's an example how to auto-create session for Login window:
+
+	// A SessionHandler implementation:
+	type sessHandler struct {}
+	func (h sessHandler) Created(s gwu.Session) {
+	    win := gwu.NewWindow("login", "Login Window")
+	    // ...add content to the login window...
+	    h.AddWindow(win)
+	}
+	func (h sessHandler) Removed(s gwu.Session) {}
+
+	// And to auto-create sessions for the login window:
+	server := gwu.NewServer("guitest","")
+	server.AddSessCreatorName("login", "Login Window")
+	server.AddSHandler(sessHandler{})
+
+Despite the use of sessions, if you access the application remotely (e.g. not from localhost), security is only guaranteed if you configure the server to run in secure (HTTPS) mode.
+
+### Under the hood
+
+User interfaces are generated HTML documents which communicate with the server with AJAX calls. The GUI server is based on the web server integrated in Go.
+
+When a Window is requested by its URL, the Window will render a complete HTML document. The Window will recursively include its child components. Components render themselves into HTML codes. When a component generates an event, the page in the browser will make an AJAX call sending the event to the server. The event will be passed to all the appropriate event handlers. Event handlers can mark components dirty, specifying that they may have changed and they must be re-rendered. When all the event handlers are done, the ids of the dirty components are sent back, and the browser will request only to render the dirty components, with AJAX calls, and the results will replace the old component nodes in the HTML DOM.
+
+Since the clients are HTTP browsers, the GWU sessions are implemented and function as HTTP sessions. Cookies are used to maintain the browser sessions.
+
+### Styling
+
+Styling the components is done through CSS. You can do this from Go code by calling the style builder's methods, or you can create external CSS files.
+
+The `Comp` interface contains a `Style()` method which returns the style builder of the component. The builder can be used to set/manipulate the style class names of the component (e.g. `SetClass()`, `AddClass()`, `RemoveClass()` methods).
+
+The builder also has get and set methods for the common CSS attributes, and the `gwu` package contains many CSS constants for CSS attribute values. Many styling can be achieved using the builder's built-in methods and constants resulting in the Go code containing no direct CSS at all. You can use the general `Get()` and `Set()` methods of the style builder to manipulate any style attributes which it does not have predefined methods for.
+
+Each Gowut component has its own CSS class derived from its name using the `"gwu-"` prefix, for example the `Button` component has the default CSS class `"gwu-Button"`. Many components use multiple CSS classes for their internal structure. These classes are listed in the documentation of the components. Gowut has multiple built-in CSS themes. A CSS theme is basically the collection of the style definitions of the style classes used by the components. You can set the default theme with the `Server.SetTheme()` method. This will be used for all windows. You can set themes individually for windows too, using the `Window.SetTheme()` method.
+
+You can create your own external CSS files where you can extend/override the definitions of the built-in style classes. For example you can define the `"gwu-Button"` style class to have red background, and the result will be that all Buttons will have red background without having to change their style individually.
