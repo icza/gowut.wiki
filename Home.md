@@ -28,7 +28,7 @@ To quickly test it and see it in action, run the **"Showcase of Features"** appl
 
 ## Further Reading
 
-Check out a full application example here: Full App Example
+Check out a full app example here: [Full App Example](https://github.com/icza/gowut/wiki/Full-App-Example)
 
 Check out the godoc of Gowut: http://godoc.org/github.com/icza/gowut/gwu
 
