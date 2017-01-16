@@ -1,3 +1,15 @@
+## Table of Contents
+
+- [Foreword](#foreword)
+- [Introduction](#introduction)
+- [Features of Gowut](#features-of-gowut)
+- [Server, Events and Sessions](#server-events-and-sessions)
+- [Under the Hood](#under-the-hood)
+- [Styling](#styling)
+- [Component Palette](#component-palette)
+- [Limitations](#limitations)
+- [Closing](#closing)
+
 ## Foreword
 
 The sources of Gowut are well documented. Be sure to check them out and use it while writing code using Gowut.
@@ -74,7 +86,7 @@ Here's an example how to auto-create session for Login window:
 
 Despite the use of sessions, if you access the application remotely (e.g. not from localhost), security is only guaranteed if you configure the server to run in secure (HTTPS) mode.
 
-### Under the hood
+### Under the Hood
 
 User interfaces are generated HTML documents which communicate with the server with AJAX calls. The GUI server is based on the web server integrated in Go.
 
@@ -94,7 +106,7 @@ Each Gowut component has its own CSS class derived from its name using the `"gwu
 
 You can create your own external CSS files where you can extend/override the definitions of the built-in style classes. For example you can define the `"gwu-Button"` style class to have red background, and the result will be that all Buttons will have red background without having to change their style individually.
 
-## Component palette
+## Component Palette
 
 Containers to group and lay out components:
 
