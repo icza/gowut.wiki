@@ -7,3 +7,7 @@ Here's a screenshot of the example application in action:
 [[https://github.com/icza/gowut/raw/dev/_images/full_app_example.png|alt=Full App Screenshot]]
 
 And you can find the source code here: [simple_demo.go](https://github.com/icza/gowut/blob/master/_examples/simple/simple_demo.go).
+
+You can run it with
+
+    go run $GOPATH/src/github.com/icza/gowut/_examples/simple/simple_demo.go
