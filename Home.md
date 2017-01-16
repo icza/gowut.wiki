@@ -20,6 +20,14 @@ To quickly test it and see it in action, run the **"Showcase of Features"** appl
 
 **Check out the live demo here: https://gowut-demo.appspot.com/show**
 
+### Features of Gowut
+
+- A component library to assemble your user interfaces with
+- A GUI server which serves browser clients
+- Session management
+- Automatic event handling and dispatching
+- (CSS) Style builder to easily manipulate the style of components
+
 ## Further reading
 
 Read the complete documentation here: [Documentation](https://github.com/icza/gowut/wiki/Documentation)
