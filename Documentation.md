@@ -136,9 +136,9 @@ Other components:
 - [`SessMonitor`](https://godoc.org/github.com/icza/gowut/gwu#SessMonitor)
 - [`Timer`](https://godoc.org/github.com/icza/gowut/gwu#Timer)
 
-### Full application example
+### Full App Example
 
-Check out the full application example here: Full App Example
+Check out the [Full App Example](https://github.com/icza/gowut/wiki/Full-App-Example)
 
 ### Limitations
 
