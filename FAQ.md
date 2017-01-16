@@ -2,9 +2,9 @@ Frequently asked questions and answers regarding to Gowut.
 
 ## Table of Contents
 
-- [How can I add/include my custom, external CSS file?](#1-how-can-i-addinclude-my-custom-external-css-file)
-- [How can I periodically refresh a component?](#2-how-can-i-periodically-refresh-a-component)
-- [How can I specify HTTP response headers that are sent with all responses?](#3-how-can-i-specify-http-response-headers-that-are-sent-with-all-responses)
+[1. How can I add/include my custom, external CSS file?](#1-how-can-i-addinclude-my-custom-external-css-file)  
+[2. How can I periodically refresh a component?](#2-how-can-i-periodically-refresh-a-component)  
+[3. How can I specify HTTP response headers that are sent with all responses?](#3-how-can-i-specify-http-response-headers-that-are-sent-with-all-responses)  
 
 ### 1. How can I add/include my custom, external CSS file?
 
