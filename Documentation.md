@@ -93,3 +93,49 @@ The builder also has get and set methods for the common CSS attributes, and the 
 Each Gowut component has its own CSS class derived from its name using the `"gwu-"` prefix, for example the `Button` component has the default CSS class `"gwu-Button"`. Many components use multiple CSS classes for their internal structure. These classes are listed in the documentation of the components. Gowut has multiple built-in CSS themes. A CSS theme is basically the collection of the style definitions of the style classes used by the components. You can set the default theme with the `Server.SetTheme()` method. This will be used for all windows. You can set themes individually for windows too, using the `Window.SetTheme()` method.
 
 You can create your own external CSS files where you can extend/override the definitions of the built-in style classes. For example you can define the `"gwu-Button"` style class to have red background, and the result will be that all Buttons will have red background without having to change their style individually.
+
+## Component palette
+
+Containers to group and lay out components:
+
+- `Expander` - shows and hides a content comp when clicking on the header comp
+- `(Link)` - allows only one optional child
+- `Panel` - it has configurable layout
+- `Table` - it is dynamic and flexible
+- `TabPanel` - for tabbed displaying components (only 1 is visible at a time)
+- `Window` - top of component hierarchy, it is an extension of the Panel
+
+Input components to get data from users:
+
+- `CheckBox`
+- `ListBox` (it's either a drop-down list or a multi-line/multi-select list box)
+- `TextBox` (it's either a one-line text box or a multi-line text area)
+- `PasswBox`
+- `RadioButton`
+- `SwitchButton`
+
+Other components:
+
+- `Button`
+- `HTML`
+- `Image`
+- `Label`
+- `Link`
+- `SessMonitor`
+- `Timer`
+
+### Full application example
+
+Check out the full application example here: Full App Example
+
+### Limitations
+
+1. Attaching `onmouseover` and `onmouseout` event handlers to a component and changing (re-rendering) the same component causes some trouble (the browsers generate multiple `mouseover` and `mouseout` events because the same HTML code is replaced under the mouse cursor).
+
+2. Attaching `onmousedown` and `onmouseup` event handlers to a check box and re-rendering it prevents `ETypeChange` handlers being called when clicking on it.
+
+### Closing
+
+From the MVC point of view looking at a Go application using Gowut, the Go components are the Model, the generated (and manipulated) HTML document in the browser is the View and the Controller is integrated in both. Gowut is ideal to create (cross platform) user interfaces for desktop applications written in Go. It is also easy and handy to write the admin and also client interfaces of your Go web application using Gowut.
+
+Happy UI coding in Go :-)
