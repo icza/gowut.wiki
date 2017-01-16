@@ -26,7 +26,7 @@ To quickly test it and see it in action, run the **"Showcase of Features"** appl
 - Automatic event handling and dispatching
 - (CSS) Style builder to easily manipulate the style of components
 
-## Further reading
+## Further Reading
 
 Check out a full application example here: Full App Example
 
