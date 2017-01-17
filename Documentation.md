@@ -38,7 +38,7 @@ To quickly test it and see it in action, run the **"Showcase of Features"** appl
 
     go run $GOPATH/src/github.com/icza/gowut/_examples/showcase/showcase.go
 
-**Check out the live demo here: https://gowut-demo.appspot.com/show**
+**Check out the live demo here: http://iczapp.com:3434/gowut-demo/show**
 
 ### Features of Gowut
 
