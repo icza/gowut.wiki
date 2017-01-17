@@ -138,7 +138,7 @@ Other components:
 
 ### Full App Example
 
-Check out the [Full App Example](https://github.com/icza/gowut/wiki/Full-App-Example)
+Check out the [Full App Example](https://github.com/icza/gowut/wiki/Full-App-Example).
 
 ### Limitations
 
