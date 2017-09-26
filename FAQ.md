@@ -12,12 +12,12 @@ There are 2 main ways to include custom CSS content.
 
 1) If you have a short CSS code you want to include, you can include it with the `Window.AddHeadHTML()` method. For example to make all labels red by default:
 
-    win.AddHeadHTML("<style>.gwu-Label{color:red}</style>")
+        win.AddHeadHTML("<style>.gwu-Label{color:red}</style>")
 
 2) If you have a long CSS code or you have it as an external file, then the recommended way is this to tell Gowut about the location of this (and other static files). You can do that with the `Server.AddStaticDir()` method. After that you can link to this file using `Window.AddHeadHTML()`:
 
-    serv.AddStaticDir("static", "/temp/staticfiles")
-    win.AddHeadHTML(`<link rel="stylesheet" type="text/css" href="/appname/static/mystyle.css">`)
+        serv.AddStaticDir("static", "/temp/staticfiles")
+        win.AddHeadHTML(`<link rel="stylesheet" type="text/css" href="/appname/static/mystyle.css">`)
 
 ### 2. How can I periodically refresh a component?
 
